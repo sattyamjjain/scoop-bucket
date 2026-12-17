@@ -1,19 +1,19 @@
 {
-    "##": "Rendered by scripts/render_packaging.py in sattyamjjain/agent-audit-kit from packaging/scoop/agent-audit-kit.json.tmpl, for release v0.7.9. Each release replaces this file; change the template there, not here.",
-    "version": "0.7.9",
+    "##": "Rendered by scripts/render_packaging.py in sattyamjjain/agent-audit-kit from packaging/scoop/agent-audit-kit.json.tmpl, for release v0.7.8. Each release replaces this file; change the template there, not here.",
+    "version": "0.7.8",
     "description": "Security scanner for MCP-connected AI agent pipelines",
     "homepage": "https://github.com/sattyamjjain/agent-audit-kit",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.9/agent-audit-kit_0.7.9_windows_amd64.zip",
-            "hash": "3fbdbeb18c5f7ce6bec93054e581b221daecb8524a975afa9a80cb9cf580cd51",
-            "extract_dir": "agent-audit-kit_0.7.9_windows_amd64"
+            "url": "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.8/agent-audit-kit_0.7.8_windows_amd64.zip",
+            "hash": "e1290e08d59282b1398c13ff1a2cb345883144b989488ab33b964af58e88b6c2",
+            "extract_dir": "agent-audit-kit_0.7.8_windows_amd64"
         },
         "arm64": {
-            "url": "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.9/agent-audit-kit_0.7.9_windows_arm64.zip",
-            "hash": "15d888e1795ba79779f5a80356f8d271522d8cae192bc450b91ccaae3955dcbb",
-            "extract_dir": "agent-audit-kit_0.7.9_windows_arm64"
+            "url": "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.8/agent-audit-kit_0.7.8_windows_arm64.zip",
+            "hash": "ce8697ffd08a93c104d019c1969bac3e52cd2b5151d843d69ac290386acd404a",
+            "extract_dir": "agent-audit-kit_0.7.8_windows_arm64"
         }
     },
     "bin": [
